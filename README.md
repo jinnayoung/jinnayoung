@@ -2,7 +2,9 @@
 
 # Hi, I'm Nayoung Jin (Kelly) 👋
 
-**Software engineer — I build small, practical tools and write down what I learn along the way.**
+**Product Tech Lead at AscentKorea**
+
+I lead engineering work on ListeningMind, a consumer insights platform built on search data. I also build practical tools and write about what I learn.
 
 [![Blog](https://img.shields.io/badge/Blog-jinnayoung.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://jinnayoung.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-@jinnayoung-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jinnayoung)
@@ -10,6 +12,12 @@
 </div>
 
 ---
+
+## What I work on
+
+- **Search analytics** — I build tools that use search queries and search results to help teams understand what people are looking for.
+- **APIs and data platforms** — I build customer-facing data APIs and pipelines with Python, FastAPI, Elasticsearch, PostgreSQL, and BigQuery.
+- **Cloud and AI workflows** — I run services on Google Cloud and integrate LLMs into product features and everyday workflows.
 
 ## ✨ Featured projects
 
