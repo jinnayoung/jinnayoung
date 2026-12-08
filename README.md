@@ -11,61 +11,38 @@ I build practical tools and write about what I learn. I'm interested in search, 
 
 </div>
 
----
+## About me
 
-## ✨ Featured projects
+안녕하세요. 진나영(Kelly)입니다. 반복해서 하는 일을 작은 도구로 만들고, 개발 중 만난 문제는 다음에도 재현할 수 있도록 기록합니다. 특히 **검색 결과를 어떻게 더 잘 찾고 비교할지**, **반복 작업을 어떻게 자동화할지**에 관심이 많아요.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+## Featured projects
 
 ### 📈 [JNJ Stock](https://github.com/jinnayoung/jnj-stock-releases)
 
-한국투자증권(**KIS**) Open API 기반 **자동매매 데스크톱 앱**
+한국투자증권(KIS) Open API를 이용하는 **자동매매 데스크톱 앱**입니다. macOS와 Windows에서 실행할 수 있고, 창을 닫아도 트레이에서 동작합니다. 새 버전이 나오면 앱에서 확인할 수 있어요.
 
-설치만 하면 바로 쓰는 macOS · Windows 앱. 트레이에서 계속 돌아가고, 새 버전은 앱이 알아서 알려줍니다.
-
-`macOS` · `Windows` · `KIS Open API`
-
-[설치 파일 받기 →](https://github.com/jinnayoung/jnj-stock-releases/releases/latest)
-
-</td>
-    <td width="50%" valign="top">
+[최신 설치 파일 받기](https://github.com/jinnayoung/jnj-stock-releases/releases/latest)
 
 ### 📝 [Kelly's Blog](https://jinnayoung.github.io)
 
-개발하면서 배운 것들을 하나씩 정리하는 기술 블로그
+개발하면서 만난 오류와 해결 과정을 정리하는 기술 블로그입니다. Java와 SQL, Airflow를 다루며 배운 내용을 남기고, 비슷한 문제를 다시 만났을 때 어디부터 확인할지 적어둡니다.
 
-삽질의 기록, 설정 에러 해결법, 데이터베이스·자동화 다루는 법까지 — 다시 검색하지 않으려고 적어 둡니다.
+[블로그 글 읽기](https://jinnayoung.github.io)
 
-`Java` · `SQL` · `Airflow` · `Notes`
+## Tech stack
 
-[글 읽으러 가기 →](https://jinnayoung.github.io)
+| 분야 | 기술 |
+| --- | --- |
+| 백엔드와 API | Python, FastAPI, Java, Spring Boot |
+| 검색과 데이터 | Elasticsearch, PostgreSQL, BigQuery, Airflow |
+| 웹 | TypeScript, JavaScript, React, Next.js, Vue |
+| 배포와 운영 | Docker, Google Cloud, Cloud Run |
 
-</td>
-  </tr>
-</table>
+## Exploring now
 
----
+- **검색과 데이터 분석** · Elasticsearch로 키워드를 집계하고 검색량 추이를 비교하는 쿼리를 다듬습니다.
+- **LLM과 자동화** · n8n과 Dify로 반복 작업을 연결하고, MCP로 모델이 외부 도구를 활용하는 방식을 실험합니다.
 
-## 🛠 Tech stack & interests
+## Away from the keyboard
 
-**Languages & frameworks**
-
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Exploring now**
-
-![LLM & AI Workflows](https://img.shields.io/badge/LLM%20%26%20AI%20Workflows-6D28D9?style=flat-square)
-
-요즘은 LLM을 실제 업무 흐름에 붙이는 방법을 실험하고 있어요. 직접 쓸 도구를 만들어 보는 게 제일 빠르더라고요.
-
----
-
-<div align="center">
-  <sub>Thanks for stopping by 🌱</sub>
-</div>
+물에서는 프리다이빙과 스쿠버다이빙을, 육지에서는 러닝을 즐깁니다.
