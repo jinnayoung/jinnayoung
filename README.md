@@ -6,6 +6,7 @@
 
 I build practical tools and write about what I learn. I'm interested in search, data engineering, and AI-powered automation.
 
+[![1sec.tools](https://img.shields.io/badge/1sec.tools-Free%20browser%20tools-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://1sec.tools)
 [![Blog](https://img.shields.io/badge/Blog-jinnayoung.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://jinnayoung.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-@jinnayoung-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jinnayoung)
 
@@ -22,6 +23,12 @@ I turn recurring tasks into small tools and document the problems I run into so 
 A **desktop app for automated trading** built on the Korea Investment & Securities (KIS) Open API. It runs on macOS and Windows, stays active in the system tray when you close the window, and lets you check for updates within the app.
 
 [Download the latest release](https://github.com/jinnayoung/jnj-stock-releases/releases/latest)
+
+### 🧰 [1sec.tools](https://1sec.tools)
+
+A **100% client-side toolkit** of free browser tools that never upload your data — no login, no backend. It includes an AI API cost calculator with prompt caching, an image compressor, JSON/CSV/TS tools, a JWT decoder, a diff checker, a regex tester, a cron generator, a `.env` ↔ YAML ↔ JSON converter, and a SQL formatter.
+
+[Open 1sec.tools](https://1sec.tools)
 
 ### 📝 [Kelly's Blog](https://jinnayoung.github.io)
 
