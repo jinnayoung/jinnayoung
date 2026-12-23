@@ -6,7 +6,8 @@
 
 I build practical tools and write about what I learn. I'm interested in search, data engineering, and AI-powered automation.
 
-[![1sec.tools](https://img.shields.io/badge/1sec.tools-Free%20browser%20tools-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://1sec.tools)
+[![1sec.tools](https://img.shields.io/badge/1sec.tools-11%20free%20browser%20tools-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://1sec.tools)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Launched%20Dec%2023%2C%202026-DA552F?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/1sec-tools?launch=1sec-tools)
 [![Blog](https://img.shields.io/badge/Blog-jinnayoung.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://jinnayoung.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-@jinnayoung-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jinnayoung)
 
@@ -26,9 +27,13 @@ A **desktop app for automated trading** built on the Korea Investment & Securiti
 
 ### 🧰 [1sec.tools](https://1sec.tools)
 
-A **100% client-side toolkit** of free browser tools that never upload your data — no login, no backend. It includes an AI API cost calculator with prompt caching, an image compressor, JSON/CSV/TS tools, a JWT decoder, a diff checker, a regex tester, a cron generator, a `.env` ↔ YAML ↔ JSON converter, and a SQL formatter.
+A **100% client-side toolkit** of **11 free browser tools** plus **9 practical guides** — no login, no backend, and nothing you type or upload ever leaves your browser. It includes an AI API cost calculator with prompt caching, a **prompt token counter**, an image compressor, JSON/CSV/TS tools, a JWT decoder, a diff checker, a regex tester, a cron generator, a `.env` ↔ YAML ↔ JSON converter, a SQL formatter, and a UTM/dev toolkit.
 
-[Open 1sec.tools](https://1sec.tools)
+- **EN / KO / JA** — every page is pre-rendered in English, Korean and Japanese (78 URLs)
+- **URL-hash sharing** — share links keep your inputs in the `#s=` URL fragment, which browsers never send to servers
+- **Launched on [Product Hunt](https://www.producthunt.com/products/1sec-tools?launch=1sec-tools)** (Dec 23, 2026)
+
+[Open 1sec.tools](https://1sec.tools) · [Browse the guides](https://1sec.tools/guides)
 
 ### 📝 [Kelly's Blog](https://jinnayoung.github.io)
 
