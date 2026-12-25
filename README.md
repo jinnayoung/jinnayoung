@@ -27,11 +27,13 @@ A **desktop app for automated trading** built on the Korea Investment & Securiti
 
 ### 🧰 [1sec.tools](https://1sec.tools)
 
-A **100% client-side toolkit** of **10 free browser tools** plus **10 practical guides** — no login, no backend, and nothing you type or upload ever leaves your browser. Its **AI Token & API Cost Calculator** counts characters, words, lines and prompt tokens live, then compares costs across **21 LLM models** (Dec 2026 prices) with prompt caching savings, batch pricing and CSV export. The other tools are an image compressor, JSON/CSV/TS tools, a dev toolkit (UTM builder, regex tester, cron helper), a JWT decoder, a diff checker, a regex tester, a cron generator, a `.env` ↔ YAML ↔ JSON converter, and a SQL formatter.
+A **100% client-side toolkit** of **10 free browser tools** plus **11 in-depth guides** — no login, no backend, and nothing you type or upload ever leaves your browser. Its **AI Token & API Cost Calculator** counts characters, words, lines and prompt tokens live, then compares costs across **21 LLM models** (Dec 2026 prices) with prompt caching savings, batch pricing and CSV export. The other tools are an image compressor, JSON/CSV/TS tools, a dev toolkit (UTM builder, regex tester, cron helper), a JWT decoder, a diff checker, a regex tester, a cron generator, a `.env` ↔ YAML ↔ JSON converter, and a SQL formatter.
 
-- **EN / KO / JA** — every page is pre-rendered in English, Korean and Japanese (78 URLs)
-- **URL-hash sharing** — share links keep your inputs in the `#s=` URL fragment, which browsers never send to servers
+- **11 in-depth guides** — every tool has its own guide, from LLM API cost and prompt caching to JSON formatting and validation
+- **EN / KO / JA** — every page is pre-rendered in English, Korean and Japanese (81 URLs)
+- **URL-hash sharing** — 6 tools keep your inputs in the `#s=` URL fragment, which browsers never send to servers
 - **Launched on [Product Hunt](https://www.producthunt.com/products/1sec-tools?launch=1sec-tools)** (Dec 23, 2026)
+- **Listed on** [BacklinkLog](https://backlinklog.com/listing/1sec.tools) and [awesome-online-tools](https://github.com/utilzyhubtools/awesome-online-tools)
 
 [Open 1sec.tools](https://1sec.tools) · [Browse the guides](https://1sec.tools/guides)
 
